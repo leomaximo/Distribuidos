@@ -1,0 +1,4 @@
+- Python **3.12** ou superior  
+- pip  
+- Servidor fornecido pelo professor  
+- Acesso à internet
